@@ -3,7 +3,8 @@ This resource is ideal for beginners looking to understand the core functionalit
 
 # NumPy Fundamentals: A Comprehensive Introduction
 
-![NumPy Logo](https://tse3.mm.bing.net/th/id/OIP.D9IMxdv8-D0xJYLYcIEE4QHaFj?w=248&h=186&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3)
+<img width="372" height="279" alt="image" src="https://github.com/user-attachments/assets/16e3444d-df4a-4fc3-a3d2-b70e0bd32c80" />
+
 
 This repository hosts a Google Colab notebook providing a hands-on introduction to NumPy, the cornerstone library for numerical operations in Python. It's structured to guide users through essential NumPy concepts with practical examples.
 
